@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Area calculator</p>
+        <h1>Measure the area of any shape</h1>
+        <p>Choose the shape, enter the dimensions, and get an instant result. Works great on desktop and mobile.</p>
+      </div>
+    </section>
+
+    <section class="calculator-section">
+      <div class="calculator-layout">
+        <div class="hero-card card">
+          <form id="area-form" class="shape-form">
+            <label for="shape">Select a shape</label>
+            <select id="shape" name="shape">
+              <option value="rectangle">Rectangle</option>
+              <option value="square">Square</option>
+              <option value="circle">Circle</option>
+              <option value="triangle">Triangle</option>
+              <option value="trapezoid">Trapezoid</option>
+              <option value="ellipse">Ellipse</option>
+              <option value="polygon">Regular polygon</option>
+              <option value="parallelogram">Parallelogram</option>
+              <option value="rhombus">Rhombus</option>
+              <option value="kite">Kite</option>
+              <option value="sector">Circle sector</option>
+            </select>
+
+            <div id="fields" class="fields"></div>
+
+            <button type="submit" class="button button-primary">Calculate area</button>
+          </form>
+
+          <div id="result" class="result-panel" hidden>
+            <p class="result-label">Result</p>
+            <p id="result-value" class="result-value"></p>
+            <p id="result-note" class="result-note"></p>
+          </div>
+        </div>
+
+        <aside class="book-photo">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" alt="Books, glasses, and notebook on a desk" />
+            <figcaption>Real-life workspace with books, glasses, and calculator tools</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
